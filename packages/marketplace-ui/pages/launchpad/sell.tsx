@@ -85,7 +85,7 @@ export const SellToken: FC = () => {
       cursor="pointer"
       onClick={() =>
         window.open(
-          "https://twitter.com/@staccart"
+          "https://twitter.com/@staccoverflow"
         )
       }
     >
